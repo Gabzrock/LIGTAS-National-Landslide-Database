@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>LIGTAS-AGAD landslide database</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Leaflet Map with Sheetlabs Data and Controls</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    
+    <!-- Leaflet Marker Cluster CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    
+</head>
+<body>
+    <div id="map"></div>
+    
+    <div class="controls">
+        <button id="gpsButton">Center on GPS</button>
+        <button id="resetZoomButton">Reset Zoom</button>
+        <button id="resetFilterButton">Reset Filters</button>
+    </div>
+    
+    <h2>Data Table</h2>
+    <div class="search-container">
+        <input type="text" id="generalSearch" placeholder="General Search..." style="width: 200px;">
+        <input type="text" id="regionFilter" placeholder="Filter by Region..." style="width: 150px;">
+        <input type="text" id="DateFilter" placeholder="Filter by Year" style="width: 150px;">
+        <input type="text" id="triggerFilter" placeholder="Filter by Landslide trigger..." style="width: 200px;">
+    </div>
+    
+    <div class="table-container">
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>LSID</th>
+                    <th>Date</th>
+                    <th>Region</th>
+                    <th>Province</th>
+                    <th>Landslide Trigger</th>
+
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be dynamically inserted here -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Modal for full details -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h3>Full Details</h3>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    
+    <!-- Leaflet Marker Cluster JS -->
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
